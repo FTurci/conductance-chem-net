@@ -32,7 +32,7 @@ RON is object oriented and is organised into three classes (in `myobjects.py`):
 
 ## Stochastic simulations
 
-Gillespie stochastic simulations were also run for this project. They were implemented by my project partner, Will Alston, within the same repository.
+Gillespie stochastic simulations were also run for this project, in order to further verify results.
 
 ## Repository contents
 
